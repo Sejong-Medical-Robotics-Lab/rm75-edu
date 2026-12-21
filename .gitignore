@@ -1,0 +1,69 @@
+# 연구실 공용 .gitignore (ROS 2 / Python / 실험 데이터)
+# 저장소 루트에 ".gitignore" 라는 이름으로 복사해 씁니다.
+# 규칙 설명: lab-handbook/docs/04-do-not-commit.md
+
+# --- 빌드 산출물 (colcon / catkin) ---
+# 주의: log/ 는 colcon 산출물로 보고 무시합니다. 학습일지 폴더 이름은 logs/ 로 씁니다.
+build/
+install/
+log/
+devel/
+.catkin_tools/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# --- 편집기, 운영체제 ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# --- 기록 데이터 (rosbag 등) ---
+*.bag
+*.db3
+*.mcap
+rosbag2_*/
+bags/
+
+# --- 학습 결과 ---
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+checkpoints/
+wandb/
+runs/
+
+# --- 영상 ---
+*.mp4
+*.mov
+*.avi
+*.webm
+*.mkv
+
+# --- 문서 원본 (Notion 에 둡니다) ---
+*.pptx
+*.ppt
+*.hwp
+*.hwpx
+
+# --- 압축 파일 ---
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# --- 비밀 ---
+.env
+*.pem
+id_rsa
+id_ed25519
